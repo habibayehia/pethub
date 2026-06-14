@@ -1,0 +1,25 @@
+/* responsive.css - للتجاوب مع جميع الشاشات */
+
+@media (max-width: 768px) {
+    .hero h1 { font-size: 1.8rem !important; }
+    .hero .lead { font-size: 1rem !important; }
+    .search-box form { flex-direction: column !important; gap: 10px !important; }
+    .search-box input, .search-box button { width: 100% !important; }
+    .service-card { margin-bottom: 20px !important; }
+    .navbar .container { padding: 0 15px !important; }
+    .nav-link { padding: 8px 12px !important; font-size: 14px !important; }
+    .btn-paw, .service-btn, .btn-adopt { padding: 6px 12px !important; font-size: 12px !important; }
+    h2 { font-size: 1.5rem !important; }
+    footer { font-size: 12px !important; padding: 15px !important; }
+}
+
+@media (max-width: 992px) {
+    .col-md-3, .col-md-4 { flex: 0 0 50% !important; max-width: 50% !important; }
+}
+
+@media (max-width: 576px) {
+    .hero { padding: 40px 0 !important; }
+    .hero h1 { font-size: 1.3rem !important; }
+    .col-md-3, .col-md-4, .col-md-6 { flex: 0 0 100% !important; max-width: 100% !important; }
+    .navbar-brand { font-size: 1.1rem !important; }
+}
